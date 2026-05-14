@@ -2,9 +2,17 @@
 
 Un repositorio de práctica para aprender el flujo de trabajo con GitHub.
 
+## Requisitos
+
+- Python 3.6 o superior
+
 ## Uso
 
-Clona el repositorio y explora los archivos.
+Clona el repositorio y ejecuta el script:
+
+```bash
+python saludo.py
+```
 
 ## Contribuir
 
